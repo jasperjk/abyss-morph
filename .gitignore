@@ -1,0 +1,16 @@
+/build/
+**/__pycache__/
+*.elf
+*.wav
+*.o
+*.a
+*.dll
+*.exe
+*.so
+*.zip
+*.fmu
+*.nam
+*.bin
+.env*
+.vscode/
+.DS_Store
